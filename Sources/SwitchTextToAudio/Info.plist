@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>Switch Text to Audio</string>
+    <key>CFBundleDisplayName</key>
+    <string>Switch Text to Audio</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.example.switchtexttoaudio</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>NSCameraUsageDescription</key>
+    <string>需要使用內建相機拍攝遊戲畫面以辨識與朗讀繁體中文對話。</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+</dict>
+</plist>

@@ -1,0 +1,421 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		276A2B35AA61E5366D331467 /* DialogueTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 469E7E896220C05004FAD9B6 /* DialogueTracker.swift */; };
+		31C7DFE76922466E741B4451 /* DialogueTrackerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A211B4DC8025F25FBA4E3AF7 /* DialogueTrackerTests.swift */; };
+		C7D8E9F0A1B2C3D4E5F60718 /* DialogueTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 469E7E896220C05004FAD9B6 /* DialogueTracker.swift */; };
+		4E823D357E39F4E656BCF8FB /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B6E5AF8EB64F91EBA8E5DBB /* App.swift */; };
+		D6921EE4C9C0B77B1EF7A1C4 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 674CF7D97BF7396E62B6483C /* Cocoa.framework */; };
+		EB3F55C4343E6E440B8589F9 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 674CF7D97BF7396E62B6483C /* Cocoa.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		469E7E896220C05004FAD9B6 /* DialogueTracker.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DialogueTracker.swift; path = Sources/SwitchTextToAudioCore/DialogueTracker.swift; sourceTree = "<group>"; };
+		674CF7D97BF7396E62B6483C /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.0.sdk/System/Library/Frameworks/Cocoa.framework; sourceTree = DEVELOPER_DIR; };
+		7B6E5AF8EB64F91EBA8E5DBB /* App.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = App.swift; path = Sources/SwitchTextToAudio/App.swift; sourceTree = "<group>"; };
+		A211B4DC8025F25FBA4E3AF7 /* DialogueTrackerTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DialogueTrackerTests.swift; path = SwitchTextToAudioTests/DialogueTrackerTests.swift; sourceTree = "<group>"; };
+		BE7C3DD3A09A58038FF5027E /* SwitchTextToAudioTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SwitchTextToAudioTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F9A8FDC88EA06CA034AD3B21 /* SwitchTextToAudio.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SwitchTextToAudio.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9CBD952D535DA314679C7632 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EB3F55C4343E6E440B8589F9 /* Cocoa.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F530AEF46C9EEB62285C2CFB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D6921EE4C9C0B77B1EF7A1C4 /* Cocoa.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		44AA05C41637845F856331E3 /* OS X */ = {
+			isa = PBXGroup;
+			children = (
+				674CF7D97BF7396E62B6483C /* Cocoa.framework */,
+			);
+			name = "OS X";
+			sourceTree = "<group>";
+		};
+		6122CAEC04662E7ABB75CDB3 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				7B6E5AF8EB64F91EBA8E5DBB /* App.swift */,
+			);
+			name = Sources;
+			sourceTree = "<group>";
+		};
+		7B1B42C5DF79373BAB662FE0 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				469E7E896220C05004FAD9B6 /* DialogueTracker.swift */,
+			);
+			name = Core;
+			sourceTree = "<group>";
+		};
+		8F7592DC374BCEDA8436339A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F9A8FDC88EA06CA034AD3B21 /* SwitchTextToAudio.app */,
+				BE7C3DD3A09A58038FF5027E /* SwitchTextToAudioTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B28D5C38DF18180499CD0D64 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				44AA05C41637845F856331E3 /* OS X */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E39941F5315631DAE1699A48 = {
+			isa = PBXGroup;
+			children = (
+				8F7592DC374BCEDA8436339A /* Products */,
+				B28D5C38DF18180499CD0D64 /* Frameworks */,
+				6122CAEC04662E7ABB75CDB3 /* Sources */,
+				7B1B42C5DF79373BAB662FE0 /* Core */,
+				F9E5C0A24A0C714B8684CD65 /* Tests */,
+			);
+			sourceTree = "<group>";
+		};
+		F9E5C0A24A0C714B8684CD65 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				A211B4DC8025F25FBA4E3AF7 /* DialogueTrackerTests.swift */,
+			);
+			name = Tests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		600CBACC1FB7D644C6A5EA8E /* SwitchTextToAudio */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B13E30BF5B287AE94DE29515 /* Build configuration list for PBXNativeTarget "SwitchTextToAudio" */;
+			buildPhases = (
+				C4759CAB9DC7E3DA2929ED65 /* Sources */,
+				F530AEF46C9EEB62285C2CFB /* Frameworks */,
+				621839C7D08DB585060B35E4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SwitchTextToAudio;
+			productName = SwitchTextToAudio;
+			productReference = F9A8FDC88EA06CA034AD3B21 /* SwitchTextToAudio.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A0ACFF3952CDE89C3F2777BE /* SwitchTextToAudioTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2A5C453816E6F3862C0131C1 /* Build configuration list for PBXNativeTarget "SwitchTextToAudioTests" */;
+			buildPhases = (
+				8D0615947C719EBB6169D79C /* Sources */,
+				9CBD952D535DA314679C7632 /* Frameworks */,
+				8E724362300148C047F4AABE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SwitchTextToAudioTests;
+			productName = SwitchTextToAudioTests;
+			productReference = BE7C3DD3A09A58038FF5027E /* SwitchTextToAudioTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		78D98DA1C675B944A9C64CF0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 9143912FB3C8E29D70D84099 /* Build configuration list for PBXProject "SwitchTextToAudio" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = E39941F5315631DAE1699A48;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 8F7592DC374BCEDA8436339A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				600CBACC1FB7D644C6A5EA8E /* SwitchTextToAudio */,
+				A0ACFF3952CDE89C3F2777BE /* SwitchTextToAudioTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		621839C7D08DB585060B35E4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8E724362300148C047F4AABE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8D0615947C719EBB6169D79C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				31C7DFE76922466E741B4451 /* DialogueTrackerTests.swift in Sources */,
+				C7D8E9F0A1B2C3D4E5F60718 /* DialogueTracker.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C4759CAB9DC7E3DA2929ED65 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4E823D357E39F4E656BCF8FB /* App.swift in Sources */,
+				276A2B35AA61E5366D331467 /* DialogueTracker.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		3B2D91F384A7466FDB82FDA3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.switchtexttoaudio.tests;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 6.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SwitchTextToAudio.app/Contents/MacOS/SwitchTextToAudio";
+			};
+			name = Debug;
+		};
+		4EE0DECBCF1588F9A067689F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		7D5FF0922AF96A9AA9C067D0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SwitchTextToAudio.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Sources/SwitchTextToAudio/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.switchtexttoaudio;
+				PRODUCT_NAME = SwitchTextToAudio;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		B96A3ED446C7AAEE72CF9F3B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SwitchTextToAudio.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Sources/SwitchTextToAudio/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.switchtexttoaudio;
+				PRODUCT_NAME = SwitchTextToAudio;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		BE42D19A72C3A0F59A237A20 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.switchtexttoaudio.tests;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 6.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SwitchTextToAudio.app/Contents/MacOS/SwitchTextToAudio";
+			};
+			name = Release;
+		};
+		F2E9889958FEA4099AF1A0FB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2A5C453816E6F3862C0131C1 /* Build configuration list for PBXNativeTarget "SwitchTextToAudioTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BE42D19A72C3A0F59A237A20 /* Release */,
+				3B2D91F384A7466FDB82FDA3 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9143912FB3C8E29D70D84099 /* Build configuration list for PBXProject "SwitchTextToAudio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4EE0DECBCF1588F9A067689F /* Debug */,
+				F2E9889958FEA4099AF1A0FB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B13E30BF5B287AE94DE29515 /* Build configuration list for PBXNativeTarget "SwitchTextToAudio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B96A3ED446C7AAEE72CF9F3B /* Release */,
+				7D5FF0922AF96A9AA9C067D0 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 78D98DA1C675B944A9C64CF0 /* Project object */;
+}
