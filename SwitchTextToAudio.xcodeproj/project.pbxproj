@@ -10,13 +10,19 @@
 		276A2B35AA61E5366D331467 /* DialogueTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 469E7E896220C05004FAD9B6 /* DialogueTracker.swift */; };
 		31C7DFE76922466E741B4451 /* DialogueTrackerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A211B4DC8025F25FBA4E3AF7 /* DialogueTrackerTests.swift */; };
 		C7D8E9F0A1B2C3D4E5F60718 /* DialogueTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 469E7E896220C05004FAD9B6 /* DialogueTracker.swift */; };
+		C7D8E9F0A1B2C3D4E5F60719 /* FishAudioService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7D8E9F0A1B2C3D4E5F6071A /* FishAudioService.swift */; };
+		D4E5F60718A1B2C3D4E5F607 /* OCRDiagnosticLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4E5F60718A1B2C3D4E5F608 /* OCRDiagnosticLogger.swift */; };
 		4E823D357E39F4E656BCF8FB /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B6E5AF8EB64F91EBA8E5DBB /* App.swift */; };
 		D6921EE4C9C0B77B1EF7A1C4 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 674CF7D97BF7396E62B6483C /* Cocoa.framework */; };
 		EB3F55C4343E6E440B8589F9 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 674CF7D97BF7396E62B6483C /* Cocoa.framework */; };
+		C7D8E9F0A1B2C3D4E5F6071B /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C7D8E9F0A1B2C3D4E5F6071C /* Security.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		469E7E896220C05004FAD9B6 /* DialogueTracker.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DialogueTracker.swift; path = Sources/SwitchTextToAudioCore/DialogueTracker.swift; sourceTree = "<group>"; };
+		C7D8E9F0A1B2C3D4E5F6071A /* FishAudioService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FishAudioService.swift; path = Sources/SwitchTextToAudioCore/FishAudioService.swift; sourceTree = "<group>"; };
+		D4E5F60718A1B2C3D4E5F608 /* OCRDiagnosticLogger.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = OCRDiagnosticLogger.swift; path = Sources/SwitchTextToAudioCore/OCRDiagnosticLogger.swift; sourceTree = "<group>"; };
+		C7D8E9F0A1B2C3D4E5F6071C /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
 		674CF7D97BF7396E62B6483C /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.0.sdk/System/Library/Frameworks/Cocoa.framework; sourceTree = DEVELOPER_DIR; };
 		7B6E5AF8EB64F91EBA8E5DBB /* App.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = App.swift; path = Sources/SwitchTextToAudio/App.swift; sourceTree = "<group>"; };
 		A211B4DC8025F25FBA4E3AF7 /* DialogueTrackerTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DialogueTrackerTests.swift; path = SwitchTextToAudioTests/DialogueTrackerTests.swift; sourceTree = "<group>"; };
@@ -38,6 +44,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				D6921EE4C9C0B77B1EF7A1C4 /* Cocoa.framework in Frameworks */,
+				C7D8E9F0A1B2C3D4E5F6071B /* Security.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -48,6 +55,7 @@
 			isa = PBXGroup;
 			children = (
 				674CF7D97BF7396E62B6483C /* Cocoa.framework */,
+				C7D8E9F0A1B2C3D4E5F6071C /* Security.framework */,
 			);
 			name = "OS X";
 			sourceTree = "<group>";
@@ -64,6 +72,8 @@
 			isa = PBXGroup;
 			children = (
 				469E7E896220C05004FAD9B6 /* DialogueTracker.swift */,
+				C7D8E9F0A1B2C3D4E5F6071A /* FishAudioService.swift */,
+				D4E5F60718A1B2C3D4E5F608 /* OCRDiagnosticLogger.swift */,
 			);
 			name = Core;
 			sourceTree = "<group>";
@@ -204,6 +214,8 @@
 			files = (
 				4E823D357E39F4E656BCF8FB /* App.swift in Sources */,
 				276A2B35AA61E5366D331467 /* DialogueTracker.swift in Sources */,
+				C7D8E9F0A1B2C3D4E5F60719 /* FishAudioService.swift in Sources */,
+				D4E5F60718A1B2C3D4E5F607 /* OCRDiagnosticLogger.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
