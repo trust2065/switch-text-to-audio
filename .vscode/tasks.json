@@ -1,0 +1,15 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build and Run SwitchTextToAudio",
+      "type": "shell",
+      "command": "xcodebuild -project SwitchTextToAudio.xcodeproj -scheme SwitchTextToAudio -configuration Debug -derivedDataPath /tmp/SwitchTextToAudioDerivedData build && open /tmp/SwitchTextToAudioDerivedData/Build/Products/Debug/SwitchTextToAudio.app",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    }
+  ]
+}
