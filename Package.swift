@@ -11,7 +11,10 @@ let package = Package(
     targets: [
         .target(
             name: "SwitchTextToAudioCore",
-            dependencies: []
+            dependencies: [],
+            linkerSettings: [
+                .linkedFramework("Security"),
+            ]
         ),
         .executableTarget(
             name: "SwitchTextToAudio",
