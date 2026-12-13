@@ -6,6 +6,7 @@ public struct DialogueTracker {
 
     private var candidateText: String?
     private var candidateSince: TimeInterval = 0
+    private var visibleLines: [String] = []
     private let stableDuration: TimeInterval
     private let similarityThreshold: Double
 
@@ -28,14 +29,19 @@ public struct DialogueTracker {
             self.candidateText = text
             if now - candidateSince >= stableDuration - 0.001 {
                 lastStableText = text
+                let lines = Self.normalizedLines(rawText)
+                let newLines = Self.newLines(comparedTo: visibleLines, in: lines, threshold: similarityThreshold)
+                visibleLines = lines
 
+                guard !newLines.isEmpty else { return nil }
+                let spokenText = newLines.joined()
                 if let lastSpokenText,
-                   Self.similarity(text, lastSpokenText) >= similarityThreshold {
+                   Self.similarity(spokenText, lastSpokenText) >= similarityThreshold {
                     return nil
                 }
 
-                lastSpokenText = text
-                return text
+                lastSpokenText = spokenText
+                return spokenText
             }
             return nil
         }
@@ -51,6 +57,7 @@ public struct DialogueTracker {
         candidateSince = 0
         lastStableText = nil
         lastSpokenText = nil
+        visibleLines = []
     }
 
     public static func normalize(_ text: String) -> String {
@@ -103,6 +110,42 @@ public struct DialogueTracker {
         return !isGrowingPrefix
             && lengthRatio <= 0.05
             && similarity(text, candidate) >= threshold
+    }
+
+    private static func normalizedLines(_ rawText: String) -> [String] {
+        rawText
+            .components(separatedBy: .newlines)
+            .map(normalize)
+            .filter { !$0.isEmpty }
+    }
+
+    private static func newLines(comparedTo previous: [String], in current: [String], threshold: Double) -> [String] {
+        guard !previous.isEmpty else { return current }
+        guard !current.isEmpty else { return [] }
+
+        var longestLength = 0
+        var longestCurrentStart = 0
+
+        for previousStart in 0..<previous.count {
+            for currentStart in 0..<current.count {
+                var length = 0
+                while previousStart + length < previous.count
+                    && currentStart + length < current.count
+                    && similarity(previous[previousStart + length], current[currentStart + length]) >= threshold {
+                    length += 1
+                }
+                if length > longestLength {
+                    longestLength = length
+                    longestCurrentStart = currentStart
+                }
+            }
+        }
+
+        guard longestLength > 0 else { return current }
+
+        let firstUnmatchedIndex = longestCurrentStart + longestLength
+        guard firstUnmatchedIndex < current.count else { return [] }
+        return Array(current[firstUnmatchedIndex...])
     }
 }
 

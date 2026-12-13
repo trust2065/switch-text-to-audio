@@ -78,4 +78,15 @@ final class DialogueTrackerTests: XCTestCase {
             0.75
         )
     }
+
+    func testSlidingTwoLineWindowSpeaksOnlyNewLine() {
+        var tracker = DialogueTracker(stableDuration: 0.8)
+
+        XCTAssertNil(tracker.update(rawText: "L1\nL2", now: 10.0))
+        XCTAssertEqual(tracker.update(rawText: "L1\nL2", now: 10.8), "L1L2")
+        XCTAssertNil(tracker.update(rawText: "L2\nL3", now: 11.0))
+        XCTAssertEqual(tracker.update(rawText: "L2\nL3", now: 11.8), "L3")
+        XCTAssertNil(tracker.update(rawText: "L3\nL4", now: 12.0))
+        XCTAssertEqual(tracker.update(rawText: "L3\nL4", now: 12.8), "L4")
+    }
 }
